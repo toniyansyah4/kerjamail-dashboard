@@ -18,4 +18,8 @@ yarn-error.log
 /.idea
 /.nova
 /.zed
+
+!.env.example
+!.env.*.example
+.secrets/
 config.bat
